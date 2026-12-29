@@ -3,15 +3,14 @@
   "version": "1.0.0",
   "author": "Open Government Products, Singapore",
   "dependencies": {
-    "@actions/core": "^1.10.0",
-    "@actions/github": "^5.1.1",
-    "@octokit/rest": "^19.0.7"
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1"
   },
   "devDependencies": {
     "@pulumi/eslint-plugin": "^0.2.0",
-    "@types/node": "^18.15.3",
+    "@types/node": "^24.19.5",
     "@typescript-eslint/eslint-plugin": "^5.55.0",
-    "@vercel/ncc": "^0.36.1",
+    "@vercel/ncc": "^0.38.4",
     "eslint": "^8.36.0",
     "eslint-config-opengovsg": "^2.0.6",
     "eslint-config-prettier": "^8.7.0",
@@ -21,7 +20,8 @@
     "eslint-plugin-react": "^7.32.2",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-simple-import-sort": "^10.0.0",
-    "prettier": "^2.8.4"
+    "prettier": "^2.8.4",
+    "typescript": "^5.9.3"
   },
   "license": "MIT",
   "main": "lib/index.js",
@@ -31,5 +31,6 @@
   },
   "scripts": {
     "build": "rm -rf lib && tsc && ncc build --source-map"
-  }
+  },
+  "type": "module"
 }
